@@ -1,0 +1,55 @@
+@import url("../components/Chat/chat.css");
+
+.App {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.Shell {
+  width: min(1380px, 100%);
+  height: min(880px, calc(100vh - 48px));
+  display: flex;
+  background: #0b141a;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ChatPane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .App {
+    padding: 0;
+    height: 100dvh;
+    min-height: 100dvh;
+    max-height: 100dvh;
+    place-items: stretch;
+    overflow: hidden;
+  }
+  .Shell {
+    width: 100%;
+    height: 100dvh;
+    min-height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+  }
+  .ChatPane {
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+  }
+  .Sidebar {
+    display: none;
+  }
+}
+

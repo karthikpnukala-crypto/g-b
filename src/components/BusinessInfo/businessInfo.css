@@ -1,0 +1,259 @@
+.BusinessInfo {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--wa-font);
+  color: #e9edef;
+}
+
+.BusinessInfoHeader {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px 10px 4px;
+  background: #000;
+}
+
+.BusinessInfoHeaderTitle {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+
+.BusinessInfoScroll {
+  flex: 1;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 16px 32px;
+}
+
+.BusinessInfoHero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0 20px;
+  text-align: center;
+}
+
+.BusinessInfoHeroAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 3px solid #9e1b64;
+  background: #fff;
+}
+
+.BusinessInfoHeroAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.BusinessInfoHeroName {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.BusinessInfoHeroPhone {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #8696a0;
+}
+
+.BusinessInfoActions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.BusinessInfoActionBtn {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  background: #1c1c1e;
+  padding: 14px 12px;
+  color: #e9edef;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.BusinessInfoActionBtn svg {
+  color: #25d366;
+}
+
+.BiCard {
+  background: #1c1c1e;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.BiCardPad {
+  padding: 14px 16px;
+}
+
+.BiCardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.BiCardText {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #e9edef;
+}
+
+.BiLink {
+  color: #25d366;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.BiSeeMore {
+  color: #25d366;
+  font-size: 14px;
+  margin-top: 6px;
+  display: inline-block;
+}
+
+.BiDivider {
+  height: 1px;
+  background: rgba(134, 150, 160, 0.2);
+  margin: 0 16px;
+}
+
+.BiRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.BiRow:active {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.BiRowIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: #8696a0;
+  display: grid;
+  place-items: center;
+}
+
+.BiRowBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.BiRowTitle {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.BiRowSub {
+  font-size: 13px;
+  color: #8696a0;
+  margin-top: 2px;
+  line-height: 1.35;
+}
+
+.BiRowValue {
+  font-size: 14px;
+  color: #8696a0;
+  margin-right: 4px;
+}
+
+.BiRowChevron {
+  color: #8696a0;
+  flex-shrink: 0;
+}
+
+.BiRowGreen .BiRowTitle {
+  color: #25d366;
+}
+
+.BiRowRed .BiRowTitle {
+  color: #ea5b5b;
+}
+
+.BiSectionLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e9edef;
+  margin: 16px 0 8px 4px;
+}
+
+.BiToggle {
+  width: 44px;
+  height: 26px;
+  border-radius: 999px;
+  background: #3b4a54;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.BiToggle::after {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #fff;
+  top: 2px;
+  left: 2px;
+}
+
+.BiContactRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+}
+
+.BiContactMeta {
+  flex: 1;
+}
+
+.BiWaIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: #25d366;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .BusinessInfoHeader {
+    padding-top: max(10px, env(safe-area-inset-top));
+  }
+  .BusinessInfoScroll {
+    padding-bottom: max(32px, env(safe-area-inset-bottom));
+  }
+}
